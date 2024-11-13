@@ -1,1 +1,5 @@
-_Em construção_
+![image](https://github.com/user-attachments/assets/a0b873fa-2a70-416b-95c7-be41ee2f3269)
+![image](https://github.com/user-attachments/assets/2c76b9a8-15f2-4462-9e70-cc6be484be91)
+![image](https://github.com/user-attachments/assets/b8e427ba-c39e-4498-be77-3b835c30f372)
+![image](https://github.com/user-attachments/assets/2015a22e-191c-4942-a4f3-d83da4fb19f3)
+![image](https://github.com/user-attachments/assets/590fa216-b889-4e2c-bbb2-d2d8fb12c898)
