@@ -4,6 +4,7 @@
 
 
 ## UC-02
+![image](https://github.com/user-attachments/assets/dd59fcbe-656d-436b-9017-bfba619277ef)
 
 ## UC-03
 
