@@ -1,5 +1,6 @@
 ## UC-01
-![UC-01](https://github.com/user-attachments/assets/3aacb77f-755f-4f01-a98f-6e31062b23cd)
+![UC01](https://github.com/user-attachments/assets/f34f6f70-5b98-4a3c-b605-8f157206cde0)
+
 
 ## UC-02
 
