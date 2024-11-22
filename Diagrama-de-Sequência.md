@@ -7,5 +7,6 @@
 ![image](https://github.com/user-attachments/assets/dd59fcbe-656d-436b-9017-bfba619277ef)
 
 ## UC-03
+![image](https://github.com/user-attachments/assets/f37ee1e4-b3f1-495f-bbcd-b44cbda48b2c)
 
 ## UC-04
